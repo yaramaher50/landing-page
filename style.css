@@ -1,0 +1,227 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+header {
+  background: url("./image-header.jpg");
+  height: 7vh;
+  width: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+header h2 {
+  color: white;
+  padding-left: 15px;
+}
+header ul {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  list-style: none;
+  padding-right: 10px;
+  padding-top: 5px;
+}
+header ul li a {
+  padding: 8px 15px;
+  color: white;
+  text-decoration: none;
+  font-size: 20px;
+}
+header ul li a:hover {
+  border-radius: 30px;
+  background: rgba(255, 255, 255, 0.363);
+}
+.Home {
+  background: url("./image-header.jpg");
+  background-size: cover;
+  width: auto;
+  height: 93vh;
+  position: relative;
+}
+.Home h1 {
+  position: absolute;
+  top: 30%;
+  left: 35%;
+  color: white;
+  font-size: 35px;
+  letter-spacing: 2px;
+  word-spacing: 10px;
+}
+.second {
+  display: flex;
+  justify-content: space-between;
+  height: 70vh;
+}
+.second .text-second {
+  padding-top: 100px;
+  padding-left: 100px;
+}
+.text-second h2,
+.text-third h2 {
+  padding-bottom: 10px;
+  font-size: 30px;
+}
+.text-second p,
+.text-third p {
+  color: #797979;
+  padding-bottom: 15px;
+}
+.text-second .btn,
+.text-third .btn {
+  text-decoration: none;
+  color: black;
+  font-size: 12px;
+  padding-bottom: 3px;
+}
+.text-second .btn:hover,
+.text-third .btn:hover {
+  border-bottom: 5px rgb(187, 187, 0) solid;
+}
+.second img {
+  width: 700px;
+}
+.third {
+  display: flex;
+  height: 80vh;
+  position: relative;
+}
+.third img {
+  width: 600px;
+}
+.text-third {
+  position: relative;
+  top: 155px;
+  left: 65px;
+}
+.text-third .btn:hover {
+  border-bottom: 5px rgb(255 115 100) solid;
+}
+
+.fourth {
+  position: relative;
+  display: flex;
+  height: 78vh;
+  width: auto;
+  background-color: rgb(28, 93, 150);
+}
+.fourth .img-fourth img {
+  height: 509px;
+  width: 695px;
+}
+.fourth .text-fourth-two,
+.text-fourth-one {
+  position: absolute;
+  top: 60%;
+  left: 218px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 200px;
+}
+.fourth .text-fourth-two {
+  position: absolute;
+  left: 885px;
+}
+.fourth .text-fourth-two h3,
+.text-fourth-one h3 {
+  padding-bottom: 15px;
+  color: rgb(0, 119, 80);
+}
+.fourth .text-fourth-two p,
+.text-fourth-one p {
+  color: rgb(0, 95, 63);
+}
+
+.fifth {
+  height: 100vh;
+}
+.fifth h2 {
+  text-align: center;
+  padding: 65px 0;
+  letter-spacing: 4px;
+  color: gray;
+}
+.fifth .main-client {
+  padding-top: 60px;
+  display: flex;
+  justify-content: space-around;
+}
+.main-client .clients {
+  display: flex;
+  flex-direction: column;
+
+  align-items: center;
+}
+.main-client .clients img {
+  border-radius: 50%;
+  height: 100px;
+  margin-bottom: 30px;
+}
+.main-client .clients p {
+  color: rgb(70, 70, 70);
+  margin-bottom: 50px;
+  width: 200px;
+}
+.main-client .clients h3 {
+  padding-bottom: 10px;
+}
+.main-client .clients span {
+  color: rgb(141, 141, 141);
+}
+.image {
+  height: 65vh;
+  display: flex;
+  background-color: #90d4c5;
+}
+.image img {
+  height: 402px;
+}
+footer {
+  height: 40vh;
+  background-color: #90d4c5;
+  display: flex;
+  align-items: center;
+flex-direction: column;
+}
+footer h2{
+    padding:50px 0 30px;
+    color: rgb(0, 101, 30);
+    font-size: 30px;
+    font-weight: bolder;
+}
+
+footer ul{
+    display: flex;
+    list-style: none;
+    justify-content: center;
+    align-items: center;
+}
+footer ul li{
+    padding-left: 20px;
+    margin-bottom: 30px;
+   color: rgb(0, 101, 30);
+}
+i{
+    color: rgb(0, 101, 30);
+    padding-left: 10px;
+    font-size: 22px;
+ margin-left: 10px;
+}
+footer ul li:hover,
+footer i:hover{
+    color: white;
+    transition: 0.2s ease;
+    cursor: pointer;
+}
+
+
+
+
+
+
+
+
+
+
